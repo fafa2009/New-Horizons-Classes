@@ -1,0 +1,33 @@
+        a{
+            text-decoration: none;
+            color: white;
+            padding: 10px;
+            transition: all 0.3s ease;
+        }
+
+        a:hover{
+            background-color: white;
+            color: green;
+        }
+
+        body{
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            width: 100%;
+            background-image: url(../image/nigeria.jpg);
+            background-size: cover;
+            background-attachment: fixed;
+            background-repeat:no-repeat;
+        }
+
+        div{
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px;
+        }
+
+        img{
+            display: block;
+            margin: 0 auto;
+            width: 200px;
+        }
