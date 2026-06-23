@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+#RedBoxContainer,#YellowBoxContainer, #BlueBoxContainer, #GreenBoxContainer, #PurpleBoxContainer {
+    min-width: 400px;
+    width: 70%;
+    margin: 50px auto;
+    height: 200px;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    height: 300px;
+
+}
+
+#RedBoxContainer > *,#YellowBoxContainer > *, #BlueBoxContainer > *, #GreenBoxContainer > *, #PurpleBoxContainer > *{
+    width: 200px;
+    padding: 10px;
+}
+
+
+#RedBoxContainer{
+   border:red solid 4px;
+}
+
+.red-box-content{
+    background-color: red;
+}
+
+
+#YellowBoxContainer{
+    border:Yellow solid 4px;
+}
+
+.yellow-box-content{
+    background-color: yellow;
+}
+
+#BlueBoxContainer{
+    border:blue solid 4px;
+}
+
+.blue-box-content{
+    background-color: blue;
+}
+
+#GreenBoxContainer{
+    border:green solid 4px;
+}
+
+.green-box-content{
+    background-color: green;
+}
+
+#PurpleBoxContainer{
+    border:purple solid 4px;
+}
+
+.purple-box-content{
+    background-color: purple;
+}

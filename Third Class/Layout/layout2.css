@@ -1,0 +1,68 @@
+#header-container {
+  background-color: rgb(27, 27, 122);
+  height: 150px;
+}
+
+#main-header {
+  height: 150px;
+  margin: auto;
+  width: 1200px;
+  background-color: aquamarine;
+}
+
+#navigation-container {
+  background-color: blue;
+  height: 40px;
+}
+
+#headline-container {
+  background-color: rgb(57, 57, 107);
+  height: 30px;
+}
+
+#content1-container {
+  background-color: rgba(194, 149, 149, 0.692);
+  height: 150px;
+  margin: 40px auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+#sidebar- left {
+  height: 150px;
+  width: 260px;
+  background-color: rgb(12, 76, 119);
+}
+
+#sidebar-right {
+  height: 150px;
+  width: 260px;
+  background-color: rgb(62, 148, 206);
+}
+
+#main-content1 {
+  height: 150px;
+
+  width: 600px;
+
+  background-color: rgb(93, 171, 223);
+}
+
+#content2-container {
+  height: 150px;
+  margin: 40px auto;
+}
+
+.content2-info {
+  height: 150px;
+  width: 20px;
+  background-color: black;
+  margin: 40px 00px;
+}
+
+#content3-container {
+  background-color: red;
+  height: 150px;
+  width: 1200px;
+  margin: 40px auto;
+}
