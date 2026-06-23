@@ -1,0 +1,264 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(../Vimeo/images/bg/bg4.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  font-family: "Google Sans", sans-serif;
+}
+
+#header-container {
+  height: 165px;
+  background-image: url(../Vimeo/images/jpg/header.jpg);
+}
+
+#main-header {
+  height: 165px;
+  width: 1000px;
+  background-image: url(../Vimeo/images/gif/main_header.gif);
+  margin: auto;
+}
+
+#navigation-container {
+  height: 35px;
+  background: white;
+}
+
+#main-navigation {
+  width: 1000px;
+  height: 35px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  /* background: #000; */
+}
+#main-navigation a {
+  text-decoration: none;
+  color: green;
+  font-size: 15px;
+  padding: 10px 30px;
+  border: 1px #cccccc inset;
+  transition: all 0.5s ease;
+}
+#main-navigation a:hover {
+  background: green;
+  color: #fff;
+}
+
+#headline-container {
+  height: 25px;
+  background-color: blue;
+}
+
+#main-headline {
+  height: 25px;
+  width: 1000px;
+  margin: auto;
+  background-color: green;
+  display: flex;
+  align-items: center;
+}
+
+#main-headline marquee {
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.5;
+  transition: all 0.5s ease-in-out;
+}
+
+#content-container {
+  width: 940px;
+  padding: 30px;
+  background-color: rgb(0, 0, 0, 75%);
+  margin: auto;
+}
+
+#slide {
+  height: 350px;
+  background-image: url(../Vimeo/images/bg/bg4.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+  border-radius: 15px;
+  margin: 30px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#slide p {
+  text-align: center;
+  font-size: 50px;
+  color: white;
+  font-family: "Google Sans", sans-serif;
+}
+
+#article1 {
+  border: 1px white solid;
+  margin: 30px 0;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+#article1 h2 {
+  color: green;
+  text-align: center;
+  font-size: 32px;
+}
+
+#article1 p {
+  color: whitesmoke;
+  text-align: center;
+}
+
+#preview1 {
+  height: 220px;
+  display: flex;
+}
+
+.preview1-info {
+  height: 220px;
+  width: 50%;
+  margin: 0 15px;
+  float: left;
+  border-radius: 5px;
+}
+
+#preview1-movie {
+  background-image: url(../Vimeo/images/jpg/2baba.jpg);
+}
+#preview1-fashion {
+  background-image: url(../Vimeo/images/jpg/olamide.jpg);
+}
+
+#article2 {
+  border: 1px white solid;
+  margin: 30px 0;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+#article2 h2 {
+  color: green;
+  text-align: center;
+  font-size: 32px;
+}
+
+#article2 p {
+  color: whitesmoke;
+  text-align: center;
+}
+
+#preview2 {
+  height: 200px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+}
+
+.preview2-info {
+  background-color: green;
+  width: 203px;
+  height: 200px;
+  border-radius: 5px;
+  flex: 1 1 100px;
+  transition: all 0.5s ease-in-out;
+}
+
+.preview2-info:hover {
+  flex: 2;
+}
+
+#lion {
+  background-image: url(../Vimeo/images/lion2.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#tiger {
+  background-image: url(../Vimeo/images/tiger.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+#bear {
+  background-image: url(../Vimeo/images/Bear.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#footer-container {
+  background-image: url(../Vimeo/images/jpg/footer.jpg);
+  background-size: cover;
+  height: 450px;
+}
+
+#footer-top {
+  width: 1000px;
+  margin: auto;
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 20px;
+}
+
+.footer-top-info {
+  width: 30%;
+}
+
+.footer-top-info .social {
+  display: flex;
+  gap: 10px;
+  padding-left: 0;
+  align-items: center;
+}
+
+.footer-top-info h2 {
+  margin: 10px 0;
+}
+
+.footer-top-info ul {
+  list-style-image: url(../Vimeo/images/png/clock.png);
+  padding: 0 20px;
+}
+
+hr {
+  width: 150px;
+  margin: 0;
+}
+
+#footer-bottom {
+  width: 1000px;
+  margin: auto;
+}
+
+#footer-bottom p {
+  text-align: center;
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+#footer-bottom p a {
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+  display: inline-block;
+}
+
+#footer-bottom p a::after {
+  content: " ";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: #fff;
+  transition: all 0.5s ease-in-out;
+}
+
+#footer-bottom p a:hover::after {
+  width: 100%;
+}
