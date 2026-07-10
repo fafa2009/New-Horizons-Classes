@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="card.css" />
+  </head>
+  <body>
+    <div class="container my-5">
+      <div class="card" style="width: 500px">
+        <div class="card-body">
+          <h3>Header Text</h3>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut sed consectetur perspiciatis soluta, nobis
+            commodi, autem illo aspernatur quo corporis accusamus! Culpa at quisquam velit maiores suscipit illo
+            corrupti voluptatibus.
+          </p>
+          <button class="btn btn-primary">Click Me</button>
+        </div>
+      </div>
+
+      <div class="card my-5" style="width: 500px">
+        <div class="card-header">
+          <h3>Header Text</h3>
+        </div>
+        <div class="card-body">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, vel voluptatum? Praesentium voluptas quis et
+            neque iusto hic saepe necessitatibus mollitia repellendus. Quae eius eos itaque perspiciatis beatae ipsum
+            inventore asperiores id. Nulla, consectetur.
+          </p>
+        </div>
+        <div class="card-footer">
+          <p>Footer Text</p>
+          <button class="btn btn-outline-dark">View More</button>
+        </div>
+      </div>
+      <!--third card-->
+      <div class="card my-5" style="width: 600px">
+        <img src="../images/Bear.jpg" class="card-img-top" alt="" srcset="" />
+        <div class="card-img-overlay text-light">
+          <h3>Bear</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, vel voluptatum? Praesentium voluptas quis et
+            neque iusto hic saepe necessitatibus mollitia repellendus. Quae eius eos itaque perspiciatis beatae ipsum
+            inventore asperiores id. Nulla, consectetur.
+          </p>
+          <button class="btn btn-outline-light">View More</button>
+        </div>
+      </div>
+
+      <!-- Fourth Card -->
+      <div class="card my-5" style="width: 600px">
+        <img src="../images/lion3.jpg" class="card-img-top" alt="" srcset="" />
+        <div class="card-img-overlay text-light text-shadow-lg">
+          <h3>Lion</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, vel voluptatum? Praesentium voluptas quis et
+            neque iusto hic saepe necessitatibus mollitia repellendus. Quae eius eos itaque perspiciatis beatae ipsum
+            inventore asperiores id. Nulla, consectetur.
+          </p>
+          <button class="btn btn-outline-light">View More</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container my-5 animal-card">
+      <div class="row justify-content-between">
+        <div class="card p-0" style="width: 300px">
+          <img src="../images/tiger.jpg" alt="" class="card-img-top" />
+          <div class="card-body">
+            <ul class="nav d-flex justify-content-between nav-tabs" role="tablist">
+              <li class="nav-item">
+                <a href="#habitat" data-bs-toggle="tab" class="nav-link">Habitat</a>
+              </li>
+              <li class="nav-item">
+                <a href="" class="nav-link">Descent</a>
+              </li>
+              <li class="nav-item">
+                <a href="" class="nav-link">Linieage</a>
+              </li>
+            </ul>
+            <div class="tab-content">
+              <div class="tab-pane active" id="habitat">
+                <p>
+                  The tiger lives in a forest habibtat and is a carnivore. It is the largest animal in the cat family.
+                </p>
+              </div>
+            </div>
+            <div>
+              <a
+                href="#collapse"
+                data-bs-toggle="collapse"
+                class="btn"
+                style="padding: 5px 10px; border: 1px solid orange; color: orange"
+                >Click Me</a
+              >
+
+              <div class="collapse" id="collapse">
+                <div id="main">
+                  <div class="card">
+                    <a href="#facts" data-bs-toggle="collapse" class="btn">Facts</a>
+                    <div class="collapse" id="facts" data-bs-parent="#main">
+                      <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, vel voluptatum? Praesentium
+                        voluptas quis et neque iusto hic saepe necessitatibus mollitia repellendus. Quae eius eos itaque
+                        perspiciatis beatae ipsum inventore asperiores id. Nulla, consectetur.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <a href="#lifestyle" data-bs-toggle="collapse" class="btn">Lifestyle</a>
+                    <div class="collapse" id="lifestyle" data-bs-parent="#main">
+                      <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, vel voluptatum? Praesentium
+                        voluptas quis et neque iusto hic saepe necessitatibus mollitia repellendus. Quae eius eos itaque
+                        perspiciatis beatae ipsum inventore asperiores id. Nulla, consectetur.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="card"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card p-0" style="width: 300px">
+          <img src="../images/parrot.jpg" alt="" class="card-img-top" />
+          <div class="card-body">
+            <h3 style="color: blue">Parrot</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, vel voluptatum? Praesentium voluptas quis
+              et neque iusto hic saepe necessitatibus mollitia repellendus. Quae eius eos itaque perspiciatis beatae
+              ipsum inventore asperiores id. Nulla, consectetur.
+            </p>
+            <button class="btn" style="padding: 5px 10px; border: 1px solid blue; color: blue">Click Me</button>
+          </div>
+        </div>
+
+        <div class="card p-0" style="width: 300px">
+          <img src="../images/lion.jpg" alt="" class="card-img-top" />
+          <div class="card-body">
+            <h3 style="color: rgb(194, 110, 15)">Lion</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, vel voluptatum? Praesentium voluptas quis
+              et neque iusto hic saepe necessitatibus mollitia repellendus. Quae eius eos itaque perspiciatis beatae
+              ipsum inventore asperiores id. Nulla, consectetur.
+            </p>
+            <button
+              class="btn"
+              style="padding: 5px 10px; border: 1px solid rgb(194, 110, 15); color: rgb(194, 110, 15)"
+            >
+              Click Me
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

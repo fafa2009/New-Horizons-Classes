@@ -1,0 +1,15 @@
+.nav-link {
+  color: white !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  color: white !important;
+}
+
+.nav-link.active,
+.nav-link.active:hover,
+.nav-link:focus,
+.nav-link:active {
+  color: rgb(100, 93, 93) !important;
+}

@@ -1,0 +1,67 @@
+* {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  border: 1px solid #ccc;
+  transition: all 0.3s ease-in-out;
+}
+
+/* 1. Register a custom CSS variable for smooth angle tracking */
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+/* 2. Outer Container (The Border Track) */
+.card-border {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  border-radius: 12px;
+  padding: 3px; /* This padding controls the exact thickness of your border */
+  background: transparent;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 3. The Spinning Gradient Background (Hidden by default, spins on hover) */
+.card-border::before {
+  content: "";
+  position: absolute;
+  width: 150%; /* Larger than the card to ensure corners are fully covered */
+  height: 150%;
+  background: conic-gradient(from var(--angle), transparent 70%, #007bff, #00ff88, transparent);
+  animation: rotateBorder 2s linear infinite;
+  animation-play-state: paused; /* Paused initially */
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* 4. Trigger animation and visibility on Hover */
+.card-border:hover::before {
+  opacity: 1;
+  animation-play-state: running;
+}
+
+/* 5. Inner Container (Hides the center of the spinning gradient) */
+.card-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #111; /* Must match or complement your site's background */
+  color: #fff;
+  border-radius: 10px; /* Slightly smaller than parent to fit perfectly */
+  padding: 20px;
+  z-index: 1; /* Pushes content safely above the spinning background */
+}
+
+/* 6. The Rotation Keyframes */
+@keyframes rotateBorder {
+  to {
+    --angle: 360deg;
+  }
+}

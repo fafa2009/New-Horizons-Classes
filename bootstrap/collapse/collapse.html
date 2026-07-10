@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="card.css" />
+  </head>
+  <body>
+    <div class="container my-5">
+      <h2>Collapse Information</h2>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Id aliquid enim suscipit, earum eius optio sed ipsum
+        perferendis ad explicabo provident iste. Itaque illo ad eaque!
+        <span id="more" class="collapse"
+          >Debitis cum cupiditate dolor soluta, rem delectus laborum libero minima repellat officia animi unde facere
+          atque ad iure eos impedit doloribus exercitationem cumque maxime recusandae voluptate! Corporis, tenetur
+          atque. Beatae doloremque molestias nesciunt ducimus, aliquid, magni in quisquam perferendis incidunt quaerat,
+          esse earum ad. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Hic doloribus aperiam voluptatum
+          omnis temporibus quaerat optio, nobis, corporis, eos ad aut nam dolore inventore tempore nesciunt architecto
+          quae corrupti fuga illum nemo neque aspernatur!
+        </span>
+      </p>
+      <button class="btn btn-dark" data-bs-toggle="collapse" data-bs-target="#more">View More</button>
+    </div>
+
+    <div class="container my-5">
+      <div id="main">
+        <div class="card">
+          <div class="card-header p-0">
+            <a href="#ict" class="btn d-block" data-bs-toggle="collapse">
+              <span class="btn btn-outline-dark">ICT Fundamentals</span>
+            </a>
+          </div>
+          <div class="collapse" id="ict" data-bs-parent="#main">
+            <div class="card-body">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, vel voluptatum? Praesentium voluptas quis
+                et neque iusto hic saepe necessitatibus mollitia repellendus. Quae eius eos itaque perspiciatis beatae
+                ipsum inventore asperiores id. Nulla, consectetur.
+              </p>
+            </div>
+          </div>
+          <!-- End Card -->
+        </div>
+        <!-- First-Card -->
+
+        <div class="card">
+          <div class="card-header p-0">
+            <a href="#content" class="btn d-block" data-bs-toggle="collapse">              <span class="btn btn-outline-dark">Web Development</span>
+            </a></a>
+          </div>
+          <div id="content" class="card-content" data-bs-parent="#main">
+            <div class="card-body">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti, maiores dolor adipisci at
+                accusantium, ipsam ad veniam obcaecati ratione totam rerum cupiditate in et quae natus alias quo
+                mollitia modi harum consectetur porro eligendi quos. Exercitationem, omnis nesciunt similique magnam
+                eius eaque consectetur expedita facere veritatis eos. Eveniet, quas sed.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Second-Card -->
+
+        <div class="card">
+          <div class="card-header p-0">
+            <a href="#mobile" class="btn d-block" data-bs-toggle="collapse">              <span class="btn btn-outline-dark">Front-End</span>
+            </a></a>
+          </div>
+          <div id="mobile" class="card-content" data-bs-parent="#main">
+            <div class="card-body">
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti, maiores dolor adipisci at
+                accusantium, ipsam ad veniam obcaecati ratione totam rerum cupiditate in et quae natus alias quo
+                mollitia modi harum consectetur porro eligendi quos. Exercitationem, omnis nesciunt similique magnam
+                eius eaque consectetur expedita facere veritatis eos. Eveniet, quas sed.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

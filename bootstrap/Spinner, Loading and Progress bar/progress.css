@@ -1,0 +1,23 @@
+.progress {
+  background-color: #e9ecef;
+  border-radius: 0.25rem;
+  height: 1.7rem;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 50%;
+  transition: width 0.8s ease-in-out;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font: large bolder;
+}
+
+/* Optional: on hover, fill to 100% */
+.progress-bar:hover {
+  width: 100%;
+}
+
+/* Respect Bootstrap's .progress-bar-animated animation */
+.progress-bar-animated {
+  animation-duration: 1s;
+}
